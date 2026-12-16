@@ -3,7 +3,7 @@ import { defineConfig } from 'vite'
 import vue from '@vitejs/plugin-vue'
 
 export default defineConfig({
-  base: './',
+  base: '/vue_projekt_course_library/',
   plugins: [vue()],
   resolve: {
     alias: {
